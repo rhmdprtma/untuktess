@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100817">
+<title>BY JOKI KENZZ — Joki Kontak & Produk Digital</title>
+<style>
+:root{--bg:#09050f;--panel:#160d20;--panel2:#21102f;--purple:#a855f7;--pink:#e879f9;--text:#f8f2ff;--muted:#bcaacb;--line:#49265f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#42145f 0,#160b20 34%,#09050f 75%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+button,a{font:inherit}button{cursor:pointer}.topbar{position:sticky;top:0;z-index:10;background:#100817ed;backdrop-filter:blur(14px);border-bottom:1px solid #4b2460;padding:12px 16px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.4px}.brand img{width:45px;height:45px;border-radius:50%;object-fit:cover;border:2px solid var(--purple)}.brand small{display:block;color:#d879ff;font-size:11px;font-weight:700}
+.iconbtn{width:46px;height:46px;border:1px solid #69348b;border-radius:14px;background:#261137;color:#f5d0fe;font-size:24px}
+.wrap{width:min(100% - 30px,920px);margin:auto}.ticker{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,#3b1058,#7418a0,#3b1058);padding:10px 0;color:#fff;font-size:12px;font-weight:800;letter-spacing:.5px}.ticker span{display:inline-block;padding-left:100%;animation:run 23s linear infinite}@keyframes run{to{transform:translateX(-100%)}}
+.hero{padding:22px 0 12px}.hero img{display:block;width:100%;border-radius:18px;border:1px solid #713a91;box-shadow:0 10px 35px #a020ff25}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:18px 0 30px}.menu-card{min-height:95px;border:1px solid #4a2b5b;border-radius:17px;background:linear-gradient(145deg,#281337,#170d20);color:var(--text);padding:16px 10px;text-align:center;font-weight:800;box-shadow:0 7px 18px #0004;transition:.2s}.menu-card:active{transform:scale(.98)}.menu-card .ico{display:block;color:#e879f9;font-size:24px;margin-bottom:7px}
+.section{padding:15px 0 35px}.eyebrow{display:inline-block;border:1px solid #75409a;background:#2b1539;color:#e9b8ff;border-radius:99px;padding:8px 14px;font-size:11px;font-weight:900;letter-spacing:1px}.section h1,.section h2{font-size:clamp(27px,6vw,42px);line-height:1.12;margin:16px 0 10px}.muted{color:var(--muted);line-height:1.7}.promo{display:block;width:100%;border-radius:16px;margin:18px 0;border:1px solid #56306b}
+.panel{background:linear-gradient(145deg,#21102e,#130b1b);border:1px solid #49275c;border-radius:18px;padding:18px;margin:14px 0;box-shadow:0 10px 25px #0003}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.item{background:#1c1027;border:1px solid #4b2a60;border-radius:15px;padding:14px;text-align:left;color:var(--text);min-height:104px}.item.selected{border:2px solid #d879ff;background:#301342;box-shadow:0 0 18px #a855f755}.item strong{display:block;font-size:14px;margin-bottom:8px}.price{font-size:20px;color:#e9a7ff;font-weight:900}.item small{color:var(--muted)}
+.primary,.secondary{display:block;width:100%;border:0;border-radius:99px;padding:15px 18px;font-weight:900;text-align:center;text-decoration:none}.primary{color:#170820;background:linear-gradient(100deg,#d879ff,#a855f7,#f0abfc);box-shadow:0 8px 22px #a855f744}.secondary{color:#f3d8ff;background:#281337;border:1px solid #71418d;margin-top:10px}.confirm{margin-top:20px;padding:17px;border-radius:16px;border:1px solid #a855f7;background:#251132;text-align:center}.confirm p{font-weight:800;line-height:1.6}
+.back{background:none;color:#e9b8ff;border:1px solid #70408b;border-radius:99px;padding:9px 15px;margin:6px 0 12px;font-weight:700}
+.page{display:none}.page.active{display:block}.drawer{position:fixed;z-index:30;inset:0;background:#0009;display:none}.drawer.open{display:block}.drawerbox{height:100%;width:min(84%,360px);background:linear-gradient(160deg,#45155f,#14091d 75%);padding:22px;box-shadow:15px 0 40px #0008}.drawerhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.drawerlink{display:block;width:100%;text-align:left;padding:15px;margin:8px 0;border:1px solid #8b48a8;border-radius:14px;background:#ffffff12;color:white;font-weight:800}
+.acc{width:100%;text-align:left;border:1px solid #58316e;background:#21102e;color:#fff;border-radius:13px;padding:15px;margin:7px 0;font-weight:850}.acc span{float:right;color:#e9a7ff}.answer{display:none;color:#d8c3e6;padding:4px 14px 14px;line-height:1.65}.answer.show{display:block}
+footer{margin-top:40px;padding:30px 0 28px;border-top:1px solid #49275c;color:#bcaacb}.footbrand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:900;color:#fff}.footbrand img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid #a855f7}.services{line-height:2;font-size:13px}.up{display:inline-block;border:1px solid #a855f7;border-radius:99px;padding:9px 17px;color:#f2d7ff;background:#281337;text-decoration:none;font-size:12px;font-weight:900;margin:15px 0}.copyright{border-top:1px solid #49275c;padding-top:16px;font-size:11px;line-height:1.8}.floatlogo{position:fixed;right:13px;bottom:15px;width:61px;height:61px;border-radius:50%;object-fit:cover;border:2px solid #d879ff;box-shadow:0 0 18px #a855f7;z-index:8}
+.notice{background:#50132e;border:1px solid #b52f73;color:#ffd6ed;border-radius:12px;padding:12px;font-size:12px;font-weight:900;line-height:1.5;margin:14px 0}
+.links a{display:block;padding:15px;margin:10px 0;background:#21102e;border:1px solid #58316e;border-radius:13px;color:#f1d7ff;text-decoration:none;font-weight:800;overflow-wrap:anywhere}
+@media(min-width:650px){.menu-grid{grid-template-columns:repeat(3,1fr)}.list{grid-template-columns:repeat(3,1fr)}.wrap{width:min(100% - 44px,920px)}}
+</style>
+</head>
+<body id="top">
+<header class="topbar">
+ <div class="brand"><img src="assets/logo-jkk.png" alt="Logo JKK"><div>BY JOKI KENZZ<small>PUSAT LAYANAN JOKI KONTAK</small></div></div>
+ <button class="iconbtn" onclick="toggleDrawer()" aria-label="Buka menu">☰</button>
+</header>
+<div class="ticker"><span>⚠️ PERINGATAN KANG JOKI KONTAK DILARANG ORDER JOKI KONTAK DI SINI, JIKA KETAHUAN PESANAN TIDAK AKAN DIPROSES ‼️　　⚠️ PERINGATAN KANG JOKI KONTAK DILARANG ORDER JOKI KONTAK DI SINI, JIKA KETAHUAN PESANAN TIDAK AKAN DIPROSES ‼️</span></div>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero"><img src="assets/hero-jkk.png" alt="Joki Kontak Kenzz"></div>
+ <div class="menu-grid">
+  <button class="menu-card" onclick="showPage('joki')"><span class="ico">♙</span>ORDER JOKI KONTAK</button>
+  <button class="menu-card" onclick="showPage('apk')"><span class="ico">◇</span>ORDER APK KEBUTUHAN JB</button>
+  <button class="menu-card" onclick="showPage('nokos')"><span class="ico">▣</span>ORDER NOKOS</button>
+  <button class="menu-card" onclick="showPage('admin')"><span class="ico">☏</span>HUBUNGI ADMIN</button>
+  <button class="menu-card" onclick="showPage('about')"><span class="ico">ⓘ</span>TENTANG JOKI KENZZ</button>
+  <button class="menu-card" onclick="showPage('contacts')"><span class="ico">♧</span>NOMOR ADMIN & GRUB/SALURAN</button>
+ </div>
+ <div class="section"><span class="eyebrow">BY JOKI KENZZ</span><h1>Joki Kontak & Produk Digital</h1><p class="muted">Selamat datang di pusat layanan Joki Kontak, APK kebutuhan JB, dan NOKOS Kenzz. Pilih layanan yang ingin kamu pesan.</p>
+ <img class="promo" src="assets/banner-joki.png" alt="Promosi Joki Kontak"><img class="promo" src="assets/banner-apk.png" alt="Promosi APK kebutuhan JB"></div>
+</section>
+
+<section id="joki" class="page section">
+ <button class="back" onclick="showPage('home')">← Kembali</button>
+ <div class="panel" style="text-align:center"><img src="assets/logo-jkk.png" alt="Logo JKK" style="width:min(100%,300px);max-height:170px;object-fit:contain"><h1>PAKET JOKI KONTAK</h1><p class="muted">Pilih durasi joki kontak yang ingin kamu pesan.</p></div>
+ <div class="notice">⚠️ PERINGATAN: KANG JOKI KONTAK DILARANG ORDER JOKI KONTAK DI SINI. JIKA KETAHUAN PESANAN TIDAK AKAN DIPROSES ‼️</div>
+ <div id="jokiList" class="list"></div><div id="jokiConfirm"></div>
+</section>
+
+<section id="apk" class="page section">
+ <button class="back" onclick="showPage('home')">← Kembali</button>
+ <div class="panel" style="text-align:center"><img src="assets/logo-jkk.png" alt="Logo JKK" style="width:min(100%,300px);max-height:170px;object-fit:contain"><h1>PAKET APK KEBUTUHAN JB</h1><p class="muted">Pilih APK yang ingin kamu pesan.</p></div>
+ <div id="apkList" class="list"></div><div id="apkConfirm"></div>
+</section>
+
+<section id="nokos" class="page section">
+ <button class="back" onclick="showPage('home')">← Kembali</button><span class="eyebrow">LAYANAN NOKOS</span><h1>PAKET NOKOS</h1><p class="muted">Pilih jenis NOKOS, lalu konfirmasi ketersediaannya kepada admin.</p>
+ <div id="nokosList" class="list"></div><div id="nokosConfirm"></div>
+</section>
+
+<section id="payment" class="page section">
+ <button class="back" onclick="goBackOrder()">← Kembali</button>
+ <div class="panel" style="text-align:center;padding:26px 18px"><div style="font-size:45px;color:#e879f9">✦</div><h1 id="paymentTitle">LANJUTKAN PEMBAYARAN DI WHATSAPP</h1><p id="paymentDesc" class="muted">LANJUTKAN PEMBAYARAN DI WHATSAPP DAN ANDA AKAN MENERIMA PESANAN.</p><a id="waOrder" class="primary" href="#" target="_blank" rel="noopener">LANJUTKAN KE WHATSAPP</a></div>
+</section>
+
+<section id="admin" class="page section"><button class="back" onclick="showPage('home')">← Kembali</button><div class="panel" style="text-align:center"><h1>HUBUNGI ADMIN DI WHATSAPP</h1><p class="muted">Tekan tombol di bawah untuk menghubungi admin utama Kenzz.</p><a class="primary" href="https://wa.me/62882019099950?text=HALO%20ADMIN%20KENZZ%20%F0%9F%91%8B" target="_blank" rel="noopener">HUBUNGI ADMIN</a></div></section>
+
+<section id="about" class="page section"><button class="back" onclick="showPage('home')">← Kembali</button><span class="eyebrow">INFORMASI</span><h1>TENTANG JOKI KENZZ</h1>
+ <button class="acc" onclick="toggleAcc(this)">PT KENZZ/OWN <span>＋</span></button><div class="answer">KENZZ TIDAK MEMPUNYAI PARTNER/OWN !</div>
+ <button class="acc" onclick="toggleAcc(this)">TIKTOK ASLI JB KENZZ <span>＋</span></button><div class="answer">TIKTOK ASLI JB KENZZ YAITU JB KENZZ STORE, PP JKK SELAIN TIKTOK ITU TIDAK ADA LAGI TIKTOK LAIN !</div>
+ <button class="acc" onclick="toggleAcc(this)">SIAPA ITU KENZZ JOKI? <span>＋</span></button><div class="answer">KENZZ JOKI ADALAH SALAH SATU PENJOKI KONTAK DAN PENJUAL PRODUK DIGITAL DAN NOKOS.</div>
+</section>
+
+<section id="contacts" class="page section"><button class="back" onclick="showPage('home')">← Kembali</button><span class="eyebrow">KONTAK RESMI</span><h1>NOMOR ADMIN YANG ASLI DAN GRUB/SALURAN</h1>
+ <div class="links">
+ <a href="https://wa.me/62882019099950" target="_blank" rel="noopener">NOMOR ADMIN UTAMA: 0882019099950</a>
+ <a href="https://wa.me/6289507070744" target="_blank" rel="noopener">NOMOR ADMIN KEDUA: 089507070744</a>
+ <a href="https://whatsapp.com/channel/0029VbCvwsWLCoX6TV0uxg1i" target="_blank" rel="noopener">LINK SALURAN UTAMA KENZZ STORE</a>
+ <a href="https://whatsapp.com/channel/0029VbDt8BmLI8YaM9Zwc72S" target="_blank" rel="noopener">LINK SALURAN JOKI KONTAK KENZZ</a>
+ <a href="https://chat.whatsapp.com/KlvqJqjL4UF1jxoIig8VhA?s=cl&p=a&mlu=4&ilr=4" target="_blank" rel="noopener">LINK GRUB JB KENZZ</a>
+ </div></section>
+<footer>
+ <div class="footbrand"><img src="assets/logo-jkk.png" alt="Logo JKK"><div>BY JOKI KENZZ<div style="font-size:11px;color:#d879ff">PUSAT LAYANAN JOKI KONTAK DAN PRODUK DIGITAL</div></div></div>
+ <h3 style="margin:25px 0 5px">LAYANAN:</h3><div class="services">JOKI KONTAK<br>APK BADAKIN WA<br>APK AUTO SV KONTAK<br>APK PIXELLAB NEON<br>APK HD IN FOTO<br>APK NOKOS<br>APK ROG</div>
+ <a class="up" href="#top" onclick="showPage('home')">LAYANAN ↑</a>
+ <div class="copyright">This website was created by @Kenzho.<br>This website was created on 8/11/2026</div>
+</footer>
+</main>
+<img class="floatlogo" src="assets/logo-jkk.png" alt="JKK">
+
+<div class="drawer" id="drawer" onclick="if(event.target===this)toggleDrawer()"><div class="drawerbox">
+ <div class="drawerhead"><div class="brand"><img src="assets/logo-jkk.png" alt=""><div>MENU KENZZ<small>JOKI KONTAK</small></div></div><button class="iconbtn" onclick="toggleDrawer()">×</button></div>
+ <button class="drawerlink" onclick="nav('home')">⌂　Beranda</button><button class="drawerlink" onclick="nav('joki')">♙　Order Joki Kontak</button><button class="drawerlink" onclick="nav('apk')">◇　APK Kebutuhan JB</button><button class="drawerlink" onclick="nav('nokos')">▣　Order NOKOS</button><button class="drawerlink" onclick="nav('admin')">☏　Hubungi Admin</button><button class="drawerlink" onclick="nav('about')">ⓘ　Tentang Kenzz</button><button class="drawerlink" onclick="nav('contacts')">♧　Nomor Admin & Saluran</button>
+</div></div>
+<script>
+const ADMIN='62882019099950';
+const joki=[['1h','1.000'],['2h','2.000'],['3h','3.000'],['4h','4.000'],['5h','5.000'],['6h','6.000'],['Paket Mingguan','7.000'],['Paket Bulanan','30.000'],['Permanent','100.000']];
+const apks=['APK BADAKIN WA','APK AUTO SV KONTAK','APK PIXELLAB NEON','APK HD IN FOTO','APK NOKOS','APK ROG'].map(n=>[n,'5.000']);
+const nokos=[['NOKOS INDO','5.000'],['NOKOS LUAR','6.000']];
+let selected=null,kind='joki',previous='home';
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function toggleDrawer(){document.getElementById('drawer').classList.toggle('open')}
+function nav(id){toggleDrawer();showPage(id)}
+function renderList(id,data,type){document.getElementById(id).innerHTML=data.map((x,i)=>`<button class="item" id="${type}-${i}" onclick="choose('${type}',${i})"><strong>${x[0]}</strong><span class="price">Rp${x[1]}</span><br><small>Tekan untuk memilih</small></button>`).join('')}
+function choose(type,i){kind=type;let data=type==='joki'?joki:type==='apk'?apks:nokos;selected=data[i];document.querySelectorAll('#'+type+'List .item').forEach(x=>x.classList.remove('selected'));document.getElementById(type+'-'+i).classList.add('selected');
+let target=document.getElementById(type+'Confirm');let label=type==='joki'?'JOKI '+selected[0].toUpperCase():selected[0];let question=type==='nokos'?`ANDA INGIN MEMESAN ${label} DENGAN HARGA ${selected[1]}?`:`ANDA INGIN MEMESAN ${label}${type==='joki'?' HARGA':' DENGAN HARGA'} ${selected[1]}?`;
+target.innerHTML=`<div class="confirm"><p>${question}<br><span style="color:#e9a7ff">IYA</span></p><button class="primary" onclick="confirmOrder()">IYA, LANJUTKAN</button></div>`;target.scrollIntoView({behavior:'smooth',block:'center'});}
+function confirmOrder(){if(!selected)return;previous=kind;let name=kind==='joki'?'JOKI '+selected[0]:selected[0];let msg='';
+if(kind==='joki'){document.getElementById('paymentTitle').textContent='LANJUTKAN PEMBAYARAN DI WHATSAPP';document.getElementById('paymentDesc').textContent='LANJUTKAN PEMBAYARAN DI WHATSAPP DAN ANDA AKAN MENERIMA FORMAT JOKINYA.';msg=`HALO ADMIN KENZZ 👋\n\nSAYA INGIN MEMESAN JOKI KONTAK\nJOKI : ${selected[0]}\nHARGA : ${selected[1]}\nSILAHKAN KIRIMKAN SAYA FORMAT JOKINYA DAN QRIS YANG MAU SAYA TEMPATI MEMBAYAR🙏.`;}
+else if(kind==='apk'){document.getElementById('paymentTitle').textContent='LANJUTKAN PEMBAYARAN DI WHATSAPP';document.getElementById('paymentDesc').textContent='LANJUTKAN PEMBAYARAN DI WHATSAPP DAN ANDA AKAN MENERIMA APKNYA.';msg=`HALO ADMIN KENZZ 👋\n\nSAYA INGIN MEMESAN ${selected[0]}\n\nSILAHKAN KIRIMKAN SAYA QRIS YANG MAU SAYA TEMPATI MEMBAYAR 🙏.`;}
+else{document.getElementById('paymentTitle').textContent='KONFIRMASI KE ADMIN JIKA NOKOS MASIH ADA/HABIS';document.getElementById('paymentDesc').textContent='Tanyakan terlebih dahulu ketersediaan NOKOS kepada admin.';let short=selected[0].replace('NOKOS ','');msg=`HALO ADMIN KENZZ 👋\n\nSAYA INGIN MENANYAKAN NOKOS ${short} APAKAH NOKOS ${short} MASIH READY ?`;}
+document.getElementById('waOrder').href='https://wa.me/'+ADMIN+'?text='+encodeURIComponent(msg);showPage('payment');}
+function goBackOrder(){showPage(previous)}
+function toggleAcc(btn){let a=btn.nextElementSibling;a.classList.toggle('show');btn.querySelector('span').textContent=a.classList.contains('show')?'−':'＋'}
+renderList('jokiList',joki,'joki');renderList('apkList',apks,'apk');renderList('nokosList',nokos,'nokos');
+</script>
+</body></html>
